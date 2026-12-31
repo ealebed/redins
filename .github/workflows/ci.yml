@@ -35,7 +35,7 @@ jobs:
         run: go vet ./...
 
       - name: 'golangci lint'
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ env.GOLANGCI_LINT_VERSION }}
           args: --timeout 4m --config .golangci.yaml
